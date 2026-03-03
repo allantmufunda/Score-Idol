@@ -1,0 +1,39 @@
+# Files for git to ignore
+errors.txt
+log.txt
+traceback.txt
+lint.txt
+
+# Directories for git to ignore
+/game/cache
+/game/saves
+/game/scrap
+/tmp
+/cache
+saves/
+tmp/
+cache/
+
+# Extensions for git to ignore
+**.rpyc
+**.rpymc
+**.swp
+**.*~
+
+# macOS-related files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows-related files
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+[Dd]esktop.ini
+
+# Python related files (as Ren'Py runs on Python)
+*.pyc
+*.pyo
+*.egg-info
+/build
